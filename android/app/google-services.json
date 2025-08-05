@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767759671158",
+    "project_id": "manavillage-6dac2",
+    "storage_bucket": "manavillage-6dac2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767759671158:android:df4cd2ffb0183218f6e457",
+        "android_client_info": {
+          "package_name": "com.example.manavillage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChvZcxhf7-25ZsT_-LPkvagDCQxTtXjCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

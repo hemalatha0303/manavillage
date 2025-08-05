@@ -1,0 +1,17 @@
+pluginManagement {
+    def flutterSdkPath = new Properties().with {
+        load(new FileInputStream(rootProject.file("local.properties")))
+        getProperty("flutter.sdk")
+    }
+
+    includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
+
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'manavillage'
+include ':app'
